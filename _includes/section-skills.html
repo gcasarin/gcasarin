@@ -1,0 +1,298 @@
+<section class="section skills-section" id="skills">
+  <div class="container">
+    <div class="row skills-header-row">
+      <div class="col-md-12 skills-title-col">
+        <h2 class="section-title">My Core Skills</h2>
+      </div>
+    </div>
+
+    <div class="row mt-4 pie-layout">
+      <div class="col-lg-5 mb-4 mb-lg-0 pie-col">
+        <div class="pie-wrapper">
+          <svg
+            class="skills-pie"
+            viewBox="0 0 220 220"
+            width="280"
+            height="280"
+            role="img"
+            aria-label="Skills breakdown: Data Analytics, Engineering, Project Management, and Interpersonal Skills"
+          >
+            <g class="pie-slices-group" transform="rotate(-45 110 110)">
+              <path
+                class="pie-slice"
+                d="M 110 110 L 110 14 A 96 96 0 0 1 206 110 Z"
+                fill="#7c3aed"
+                data-target="da"
+              />
+
+              <path
+                class="pie-slice"
+                d="M 110 110 L 206 110 A 96 96 0 0 1 110 206 Z"
+                fill="#00c8d7"
+                data-target="eng"
+              />
+
+              <path
+                class="pie-slice"
+                d="M 110 110 L 110 206 A 96 96 0 0 1 14 110 Z"
+                fill="#ef233c"
+                data-target="pm"
+              />
+
+              <path
+                class="pie-slice"
+                d="M 110 110 L 14 110 A 96 96 0 0 1 110 14 Z"
+                fill="#ffc400"
+                data-target="is"
+              />
+            </g>
+
+            <!-- Singolo cerchio centrale -->
+            <circle class="donut-hole" cx="110" cy="110" r="49" />
+            <image
+              href="{{ '/images/arrows.png' | relative_url }}"
+              x="70"
+              y="70"
+              width="80"
+              height="80"
+              preserveAspectRatio="xMidYMid meet"
+              aria-hidden="true"
+              pointer-events="none"
+            />
+          </svg>
+        </div>
+      </div>
+
+      <div class="col-lg-7 pillars-col">
+        <div class="pie-pillars">
+          <div class="pie-pillar pie-pillar--da" data-slice="da">
+            <div class="pie-pillar__head">
+              <span class="pie-dot" style="background: #8c52ff;"></span>
+              <h4 class="pie-pillar__title">Data Analytics &amp; ML</h4>
+            </div>
+            <ul class="pie-pillar__list">
+              Excel • SQL • Python - Pandas, Numpy, Matplotlib, Scikit-Learn • Tableau
+            </ul>
+          </div>
+
+          <div class="pie-pillar pie-pillar--eng" data-slice="eng">
+            <div class="pie-pillar__head">
+              <span class="pie-dot" style="background: #09f8ff;"></span>
+              <h4 class="pie-pillar__title">Engineering</h4>
+            </div>
+            <ul class="pie-pillar__list">
+              Master's degree in Mechanical Engineering
+            </ul>
+          </div>
+
+          <div class="pie-pillar pie-pillar--pm" data-slice="pm">
+            <div class="pie-pillar__head">
+              <span class="pie-dot" style="background: #d90000;"></span>
+              <h4 class="pie-pillar__title">Project Management</h4>
+            </div>
+            <ul class="pie-pillar__list">
+              CAPM® certified - Project Management Institute
+            </ul>
+          </div>
+
+          <div class="pie-pillar pie-pillar--is" data-slice="is">
+            <div class="pie-pillar__head">
+              <span class="pie-dot" style="background: #ffd809;"></span>
+              <h4 class="pie-pillar__title">Interpersonal Skills</h4>
+            </div>
+            <ul class="pie-pillar__list">
+              Client consulting • Effective communication • Team working
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  .skills-section .skills-header-row {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .skills-section .skills-title-col {
+    width: 100%;
+    margin-left: auto;
+    text-align: right !important;
+  }
+
+  .skills-section .section-title {
+    display: block;
+    width: 100%;
+    text-align: right !important;
+    margin-left: auto;
+  }
+
+  @media (min-width: 992px) {
+    .skills-section .pie-layout {
+      display: flex !important;
+      align-items: center !important;
+    }
+  }
+
+  .skills-section .pie-col {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+  }
+
+  .skills-section .pie-wrapper {
+    width: 280px;
+    height: 280px;
+    aspect-ratio: 1 / 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    filter: drop-shadow(0 12px 24px rgba(15, 23, 42, 0.14));
+  }
+
+  .skills-section .skills-pie {
+    width: 280px;
+    height: 280px;
+    max-width: 100%;
+    aspect-ratio: 1 / 1;
+    display: block;
+    overflow: visible;
+  }
+
+  .skills-section .pie-slice {
+    stroke: #e9e9e9;
+    stroke-width: 4;
+    stroke-linejoin: round;
+    cursor: pointer;
+    transform-origin: 110px 110px;
+    transition: transform 0.22s ease, opacity 0.22s ease;
+  }
+
+  .skills-section .pie-slice:hover,
+  .skills-section .pie-slice.is-active {
+    transform: scale(1.10);
+  }
+
+  .skills-section .donut-hole {
+    fill: var(--bs-body-bg, #e0e0e0);
+    pointer-events: none;
+  }
+
+  .skills-section .pie-pillars {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+
+  .skills-section .pie-pillar {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 1rem 1.25rem;
+    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
+    border-left: 5px solid transparent;
+    transition:
+      transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 0.24s ease,
+      background-color 0.24s ease;
+  }
+
+  .skills-section .pie-pillar--da {
+    border-left-color: #8c52ff;
+  }
+
+  .skills-section .pie-pillar--eng {
+    border-left-color: #09f8ff;
+  }
+
+  .skills-section .pie-pillar--pm {
+    border-left-color: #d90000;
+  }
+
+  .skills-section .pie-pillar--is {
+    border-left-color: #ffd809;
+  }
+
+  .skills-section .pie-pillar.is-active {
+    transform: translateX(12px) scale(1.02);
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.16);
+  }
+
+  .skills-section .pie-pillar--da.is-active {
+    background-color: rgba(140, 82, 255, 0.08);
+  }
+
+  .skills-section .pie-pillar--eng.is-active {
+    background-color: rgba(9, 248, 255, 0.12);
+  }
+
+  .skills-section .pie-pillar--pm.is-active {
+    background-color: rgba(217, 0, 0, 0.08);
+  }
+
+  .skills-section .pie-pillar--is.is-active {
+    background-color: rgba(255, 216, 9, 0.12);
+  }
+
+  .skills-section .pie-pillar__head {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin-bottom: 0.45rem;
+  }
+
+  .skills-section .pie-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+
+  .skills-section .pie-pillar__title {
+    margin: 0;
+    font-weight: 700;
+    font-size: 1.20rem;
+  }
+
+  .skills-section .pie-pillar__list {
+    margin: 0;
+    padding-left: 1.2rem;
+    font-size: 0.96rem;
+    color: #334155;
+  }
+</style>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const slices = document.querySelectorAll(".skills-section .pie-slice");
+    const pillars = document.querySelectorAll(".skills-section .pie-pillar");
+
+    function setHighlight(key) {
+      slices.forEach((slice) =>
+        slice.classList.toggle("is-active", slice.dataset.target === key)
+      );
+
+      pillars.forEach((pillar) =>
+        pillar.classList.toggle("is-active", pillar.dataset.slice === key)
+      );
+    }
+
+    function clearHighlight() {
+      slices.forEach((slice) => slice.classList.remove("is-active"));
+      pillars.forEach((pillar) => pillar.classList.remove("is-active"));
+    }
+
+    slices.forEach((slice) => {
+      slice.addEventListener("mouseenter", () => setHighlight(slice.dataset.target));
+      slice.addEventListener("mouseleave", clearHighlight);
+      slice.addEventListener("click", () => setHighlight(slice.dataset.target));
+    });
+
+    pillars.forEach((pillar) => {
+      pillar.addEventListener("mouseenter", () => setHighlight(pillar.dataset.slice));
+      pillar.addEventListener("mouseleave", clearHighlight);
+    });
+  });
+</script>
